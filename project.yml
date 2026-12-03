@@ -1,0 +1,29 @@
+name: ClaudeForSiri
+options:
+  bundleIdPrefix: local.claudeforsiri
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  ClaudeForSiri:
+    type: application
+    platform: macOS
+    sources: [ClaudeForSiri/Sources]
+    info:
+      path: ClaudeForSiri/Info.plist
+      properties:
+        CFBundleDisplayName: Claude for Siri
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHumanReadableCopyright: ""
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.claudeforsiri.app
+        PRODUCT_NAME: Claude for Siri
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        ENABLE_HARDENED_RUNTIME: NO
+        GENERATE_INFOPLIST_FILE: NO
