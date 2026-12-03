@@ -4,6 +4,8 @@ A small macOS app that lets Siri talk to Claude. The app registers App Intents
 (App Shortcuts), so Siri knows the phrases as soon as the app has been launched once.
 You don't have to build anything in the Shortcuts app.
 
+<p align="center"><img src="docs/screenshot.jpg" alt="The Claude for Siri setup window: API key, model and effort pickers, a test button, and the Siri phrases" width="460"></p>
+
 ## How it works
 
 ```
